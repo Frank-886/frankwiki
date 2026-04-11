@@ -1,0 +1,13 @@
+# Foam template cache
+.foam/templates/.cache/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
